@@ -18,7 +18,7 @@
      NAVIGATION
 ============================================================ -->
 <nav id="nav">
-  <a href="#hero" class="nav-logo">
+  <a href="index.html" class="nav-logo">
     <img src="images/logo.png" alt="Logo Sakura by Céline">
     <div class="nav-logo-text">
       <span class="nav-logo-script">Sakura</span>
@@ -27,13 +27,11 @@
   </a>
 
   <ul class="nav-links">
-    <li><a href="#about">À propos</a></li>
-    <li><a href="#services">Soins</a></li>
-    <li><a href="#produits">Produits</a></li>
-    <li><a href="#galerie">Galerie</a></li>
-    <li><a href="#avis">Avis</a></li>
-    <li><a href="#partenariat">Partenariat</a></li>
-    <li><a href="#rendez-vous" class="nav-rdv">Réserver</a></li>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="soins.html">Soins</a></li>
+    <li><a href="univers.html">L'Univers</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="reserver.html" class="nav-rdv">Réserver</a></li>
   </ul>
 
   <button class="hamburger" id="burger" aria-label="Menu">
@@ -44,13 +42,11 @@
 <!-- Mobile nav -->
 <div id="mobile-nav">
   <button class="close-btn" onclick="closeMobile()">✕</button>
-  <a href="#about"        onclick="closeMobile()">À propos</a>
-  <a href="#services"     onclick="closeMobile()">Soins</a>
-  <a href="#produits"     onclick="closeMobile()">Produits</a>
-  <a href="#galerie"      onclick="closeMobile()">Galerie</a>
-  <a href="#avis"         onclick="closeMobile()">Avis</a>
-  <a href="#partenariat"  onclick="closeMobile()">Partenariat</a>
-  <a href="#rendez-vous"  onclick="closeMobile()">Réserver</a>
+  <a href="index.html" onclick="closeMobile()">Accueil</a>
+  <a href="soins.html" onclick="closeMobile()">Soins</a>
+  <a href="univers.html" onclick="closeMobile()">L'Univers</a>
+  <a href="galerie.html" onclick="closeMobile()">Galerie</a>
+  <a href="reserver.html" onclick="closeMobile()">Réserver</a>
 </div>
 
 <!-- ============================================================
@@ -74,7 +70,7 @@
         <p class="hero-desc">Venez découvrir un espace dédié à votre bien-être et à votre beauté. Épilations, massages relaxants, soins du visage, manucure, pédicure et bien plus encore — dans un cocon chaleureux et professionnel.</p>
         <div class="hero-actions">
           <a href="https://www.planity.com/sakura-by-celine-65400-argeles-gazost" target="_blank" class="btn btn-fuchsia">Réserver en ligne</a>
-          <a href="#services" class="btn btn-outline-pink">Découvrir les soins</a>
+          <a href="soins.html" class="btn btn-outline-pink">Découvrir les soins</a>
         </div>
         <div class="hero-badges">
           <div class="hero-badge">
@@ -153,130 +149,7 @@
 </section>
 
 <!-- ============================================================
-     SERVICES
-============================================================ -->
-<section id="services">
-  <div class="container">
-    <div class="section-header fade">
-      <span class="tag">Prestations</span>
-      <h2 class="title-script">Nos soins</h2>
-      <div class="divider-pink center"></div>
-      <p style="font-size:0.95rem; color:var(--text-muted); max-width:520px; margin: 0 auto; font-weight:300; line-height:1.7;">Une gamme complète de soins beauté et bien-être, dans un espace chaleureux au cœur d'Argelès-Gazost.</p>
-    </div>
-
-    <div class="services-grid">
-
-      <div class="service-card fade">
-        <div class="service-icon">💅</div>
-        <div class="service-name">Manucure & Pédicure</div>
-        <p class="service-desc">Soin complet des mains et des pieds. Pose de vernis semi-permanent, nail art, modelage relaxant pour des mains et pieds parfaits.</p>
-      </div>
-
-      <div class="service-card fade fade-d1">
-        <div class="service-icon">👁</div>
-        <div class="service-name">Rehaussement de cils</div>
-        <p class="service-desc">Technique naturelle pour sublimer votre regard. Un effet courbé et allongé qui dure jusqu'à 8 semaines, sans entretien quotidien.</p>
-      </div>
-
-      <div class="service-card fade fade-d2">
-        <div class="service-icon">🌸</div>
-        <div class="service-name">Épilations</div>
-        <p class="service-desc">Épilations à la cire pour toutes les zones, réalisées avec douceur et précision pour un résultat durable et une peau soyeuse.</p>
-      </div>
-
-      <div class="service-card fade">
-        <div class="service-icon">💆</div>
-        <div class="service-name">Massages relaxants</div>
-        <p class="service-desc">Massages corps enveloppants pour relâcher les tensions, libérer le stress et retrouver un équilibre profond. Une parenthèse de douceur.</p>
-      </div>
-
-      <div class="service-card fade fade-d1">
-        <div class="service-icon">✨</div>
-        <div class="service-name">Soins du visage</div>
-        <p class="service-desc">Soins nettoyants, hydratants et anti-âge réalisés avec les cosmétiques bio Clairjoie Paris. Peau éclatante et revitalisée garantie.</p>
-      </div>
-
-      <div class="service-card fade fade-d2">
-        <div class="service-icon">🩷</div>
-        <div class="service-name">Drainage lymphatique</div>
-        <p class="service-desc">Technique de massage doux favorisant la circulation lymphatique. Idéal contre la rétention d'eau, pour des jambes légères et un corps tonifié.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     PRODUITS
-============================================================ -->
-<section id="produits">
-  <div class="container">
-    <div class="section-header fade">
-      <span class="tag">Ce que j'utilise</span>
-      <h2 class="title-script">Produits d'exception</h2>
-      <div class="divider-pink center"></div>
-    </div>
-
-    <div class="produits-grid">
-
-      <div class="produit-card fade">
-        <div class="produit-bg" style="background-image: url('images/clairjoie-1.jpeg');"></div>
-        <div class="produit-overlay"></div>
-        <div class="produit-content">
-          <span class="produit-badge">Bio certifié · Made in France</span>
-          <div class="produit-name">Clairjoie Paris</div>
-          <p class="produit-desc">Cosmétiques bio et naturels depuis 2005, conçus dans un laboratoire certifié en Loire-Atlantique. Crèmes visage, gommages et soins anti-âge d'une exigence absolue.</p>
-        </div>
-      </div>
-
-      <div class="produit-card fade fade-d1">
-        <div class="produit-bg" style="background-image: url('images/skincare-coreenne.jpeg');"></div>
-        <div class="produit-overlay"></div>
-        <div class="produit-content">
-          <span class="produit-badge">K-Beauty · Skincare Coréenne</span>
-          <div class="produit-name">Skincare Coréenne</div>
-          <p class="produit-desc">Les meilleures innovations de la K-Beauty pour une hydratation intense, un éclat garanti et une peau revitalisée. Des soins visage d'avant-garde.</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     GALERIE
-============================================================ -->
-<section id="galerie">
-  <div class="container">
-    <div class="section-header fade">
-      <span class="tag">Réalisations</span>
-      <h2 class="title-script">Galerie</h2>
-      <div class="divider-pink center"></div>
-    </div>
-
-    <div class="galerie-grid">
-
-      <div class="galerie-item fade">
-        <img src="images/nails-semi-perm.png" alt="Semi-permanent Couleurs d'automne">
-        <div class="galerie-label">Semi-permanent</div>
-      </div>
-
-      <div class="galerie-item fade fade-d1">
-        <img src="images/drainage-lymphatique.png" alt="Drainage lymphatique">
-        <div class="galerie-label">Drainage lymphatique</div>
-      </div>
-
-      <div class="galerie-item fade fade-d2">
-        <img src="images/clairjoie-2.jpeg" alt="Soins Clairjoie">
-        <div class="galerie-label">Soins visage Clairjoie</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     AVIS CLIENTS
+     AVIS CLIENTS (3 cartes statiques)
 ============================================================ -->
 <section id="avis">
   <div class="container">
@@ -304,182 +177,46 @@
       </div>
     </div>
 
-    <!-- Carousel -->
-    <div class="avis-carousel-wrap fade">
-      <div class="avis-carousel" id="avisCarousel">
+    <!-- 3 avis statiques -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:1.5rem;">
 
-        <div class="avis-card">
-          <span class="avis-google-icon">★</span>
-          <div class="avis-card-top">
-            <div class="avis-avatar" style="background: linear-gradient(135deg,#d4267e,#e8509a);">M</div>
-            <div>
-              <div class="avis-name">Marie-Pierre L.</div>
-              <div class="avis-date">Il y a 2 semaines</div>
-            </div>
+      <div class="avis-card fade">
+        <span class="avis-google-icon">★</span>
+        <div class="avis-card-top">
+          <div class="avis-avatar" style="background: linear-gradient(135deg,#d4267e,#e8509a);">M</div>
+          <div>
+            <div class="avis-name">Marie-Pierre L.</div>
+            <div class="avis-date">Il y a 2 semaines</div>
           </div>
-          <div class="avis-stars">★★★★★</div>
-          <p class="avis-text">Céline est une vraie professionnelle ! Mes soins visage sont toujours parfaits et les produits Clairjoie sentent divinement bon. Un vrai moment de détente. Je recommande vivement !</p>
         </div>
-
-        <div class="avis-card">
-          <span class="avis-google-icon">★</span>
-          <div class="avis-card-top">
-            <div class="avis-avatar" style="background: linear-gradient(135deg,#7c3aed,#a855f7);">S</div>
-            <div>
-              <div class="avis-name">Sophie D.</div>
-              <div class="avis-date">Il y a 1 mois</div>
-            </div>
-          </div>
-          <div class="avis-stars">★★★★★</div>
-          <p class="avis-text">Drainage lymphatique + soin visage — résultat bluffant ! Céline est très à l'écoute et l'ambiance est super apaisante. Je reviens tous les mois maintenant.</p>
-        </div>
-
-        <div class="avis-card">
-          <span class="avis-google-icon">★</span>
-          <div class="avis-card-top">
-            <div class="avis-avatar" style="background: linear-gradient(135deg,#0ea5e9,#38bdf8);">A</div>
-            <div>
-              <div class="avis-name">Aurélie B.</div>
-              <div class="avis-date">Il y a 3 semaines</div>
-            </div>
-          </div>
-          <div class="avis-stars">★★★★★</div>
-          <p class="avis-text">Excellent rehaussement de cils, mon regard est sublimé et ça dure vraiment 6-8 semaines comme promis. L'accueil est chaleureux et on se sent entre de bonnes mains.</p>
-        </div>
-
-        <div class="avis-card">
-          <span class="avis-google-icon">★</span>
-          <div class="avis-card-top">
-            <div class="avis-avatar" style="background: linear-gradient(135deg,#f59e0b,#fbbf24);">I</div>
-            <div>
-              <div class="avis-name">Isabelle M.</div>
-              <div class="avis-date">Il y a 2 mois</div>
-            </div>
-          </div>
-          <div class="avis-stars">★★★★★</div>
-          <p class="avis-text">La manucure semi-permanente est du travail soigné et ça tient très bien ! J'adore l'ambiance cosy du salon. Céline est très douce et professionnelle. Incontournable à Argelès !</p>
-        </div>
-
-        <div class="avis-card">
-          <span class="avis-google-icon">★</span>
-          <div class="avis-card-top">
-            <div class="avis-avatar" style="background: linear-gradient(135deg,#10b981,#34d399);">J</div>
-            <div>
-              <div class="avis-name">Julie R.</div>
-              <div class="avis-date">Il y a 5 semaines</div>
-            </div>
-          </div>
-          <div class="avis-stars">★★★★★</div>
-          <p class="avis-text">Première visite pour une épilation complète — top ! Céline est rapide, précise et professionnelle. Douleur minimale et résultat impeccable. Je suis repartie avec mon prochain rendez-vous !</p>
-        </div>
-
-        <div class="avis-card">
-          <span class="avis-google-icon">★</span>
-          <div class="avis-card-top">
-            <div class="avis-avatar" style="background: linear-gradient(135deg,#ec4899,#f472b6);">N</div>
-            <div>
-              <div class="avis-name">Nathalie G.</div>
-              <div class="avis-date">Il y a 2 mois</div>
-            </div>
-          </div>
-          <div class="avis-stars">★★★★★</div>
-          <p class="avis-text">Massage relaxant absolument divin. On sent que Céline aime vraiment son travail. L'espace est propre, bien décoré et on repart complètement apaisée. Un grand merci à elle !</p>
-        </div>
-
-        <div class="avis-card">
-          <span class="avis-google-icon">★</span>
-          <div class="avis-card-top">
-            <div class="avis-avatar" style="background: linear-gradient(135deg,#6366f1,#818cf8);">L</div>
-            <div>
-              <div class="avis-name">Laura F.</div>
-              <div class="avis-date">Il y a 3 mois</div>
-            </div>
-          </div>
-          <div class="avis-stars">★★★★★</div>
-          <p class="avis-text">Je suis membre de Pyrénées Gym et grâce au partenariat j'ai découvert l'institut. Quelle belle découverte ! 20% de réduction + des soins de qualité = combo parfait !</p>
-        </div>
-
-        <div class="avis-card">
-          <span class="avis-google-icon">★</span>
-          <div class="avis-card-top">
-            <div class="avis-avatar" style="background: linear-gradient(135deg,#ef4444,#f87171);">C</div>
-            <div>
-              <div class="avis-name">Claire T.</div>
-              <div class="avis-date">Il y a 6 semaines</div>
-            </div>
-          </div>
-          <div class="avis-stars">★★★★★</div>
-          <p class="avis-text">Soin du visage aux produits bio Clairjoie, ma peau était rayonnante pendant une semaine entière. Céline explique tout ce qu'elle fait et prend vraiment le temps. Parfait !</p>
-        </div>
-
-        <div class="avis-card">
-          <span class="avis-google-icon">★</span>
-          <div class="avis-card-top">
-            <div class="avis-avatar" style="background: linear-gradient(135deg,#d97706,#f59e0b);">É</div>
-            <div>
-              <div class="avis-name">Élodie V.</div>
-              <div class="avis-date">Il y a 1 mois</div>
-            </div>
-          </div>
-          <div class="avis-stars">★★★★★</div>
-          <p class="avis-text">Ouvert le dimanche c'est super pratique ! J'ai pu prendre rdv sans me bousculer en semaine. Manucure parfaite, Céline est aux petits soins. Je reviendrai sans hésitation !</p>
-        </div>
-
-        <div class="avis-card">
-          <span class="avis-google-icon">★</span>
-          <div class="avis-card-top">
-            <div class="avis-avatar" style="background: linear-gradient(135deg,#0891b2,#22d3ee);">S</div>
-            <div>
-              <div class="avis-name">Sandrine P.</div>
-              <div class="avis-date">Il y a 4 mois</div>
-            </div>
-          </div>
-          <div class="avis-stars">★★★★★</div>
-          <p class="avis-text">Drainage lymphatique très efficace, mes jambes sont tellement plus légères. Céline maîtrise parfaitement la technique. Salon propre, ambiance zen. Je recommande à toutes mes amies !</p>
-        </div>
-
-      </div><!-- /.avis-carousel -->
-
-      <!-- Navigation -->
-      <div class="avis-nav">
-        <button class="avis-arrow" id="avisPrev" aria-label="Précédent">&#8592;</button>
-        <div class="avis-dots" id="avisDots"></div>
-        <button class="avis-arrow" id="avisNext" aria-label="Suivant">&#8594;</button>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">Céline est une vraie professionnelle ! Mes soins visage sont toujours parfaits et les produits Clairjoie sentent divinement bon. Un vrai moment de détente. Je recommande vivement !</p>
       </div>
 
-    </div><!-- /.avis-carousel-wrap -->
-  </div>
-</section>
-
-<!-- ============================================================
-     PARTENARIAT
-============================================================ -->
-<section id="partenariat">
-  <!-- Deco petals -->
-  <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none;opacity:0.1;">
-    <div style="position:absolute;top:-50px;right:-50px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,0.15);"></div>
-    <div style="position:absolute;bottom:-80px;left:10%;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,0.1);"></div>
-  </div>
-
-  <div class="container">
-    <div class="partner-wrap">
-
-      <div class="partner-text fade">
-        <span class="tag">Offre exclusive</span>
-        <div class="partner-title">Partenariat<br>Pyrénées Gym</div>
-        <p class="partner-desc">Sakura by Céline et Pyrénées Gym s'associent pour prendre soin de vous dans tous les sens du terme. Coaching, fitness, nutrition… et maintenant beauté et bien-être !</p>
-
-        <div class="partner-highlight">
-          <div class="partner-pct">20%</div>
-          <div class="partner-pct-txt">de remise sur tous les soins de l'institut<br>pour les membres de Pyrénées Gym</div>
+      <div class="avis-card fade fade-d1">
+        <span class="avis-google-icon">★</span>
+        <div class="avis-card-top">
+          <div class="avis-avatar" style="background: linear-gradient(135deg,#7c3aed,#a855f7);">S</div>
+          <div>
+            <div class="avis-name">Sophie D.</div>
+            <div class="avis-date">Il y a 1 mois</div>
+          </div>
         </div>
-
-        <p style="font-size:0.82rem;color:rgba(255,255,255,0.6);margin-bottom:1.5rem;">Offres non cumulables · Sur présentation de votre carte membre</p>
-        <a href="https://www.planity.com/sakura-by-celine-65400-argeles-gazost" target="_blank" class="btn btn-white">Réserver avec réduction</a>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">Drainage lymphatique + soin visage — résultat bluffant ! Céline est très à l'écoute et l'ambiance est super apaisante. Je reviens tous les mois maintenant.</p>
       </div>
 
-      <div class="partner-img-wrap fade fade-d1">
-        <img src="images/partenariat-gym.jpeg" alt="Partenariat Pyrénées Gym">
+      <div class="avis-card fade fade-d2">
+        <span class="avis-google-icon">★</span>
+        <div class="avis-card-top">
+          <div class="avis-avatar" style="background: linear-gradient(135deg,#0ea5e9,#38bdf8);">A</div>
+          <div>
+            <div class="avis-name">Aurélie B.</div>
+            <div class="avis-date">Il y a 3 semaines</div>
+          </div>
+        </div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">Excellent rehaussement de cils, mon regard est sublimé et ça dure vraiment 6-8 semaines comme promis. L'accueil est chaleureux et on se sent entre de bonnes mains.</p>
       </div>
 
     </div>
@@ -487,75 +224,12 @@
 </section>
 
 <!-- ============================================================
-     RENDEZ-VOUS
+     CTA BAND
 ============================================================ -->
-<section id="rendez-vous">
+<section style="background:linear-gradient(135deg,#d4267e,#e8509a);padding:4rem 0;text-align:center;">
   <div class="container">
-    <div class="rdv-wrap">
-
-      <div class="rdv-text fade">
-        <span class="tag">Réservation</span>
-        <h2 class="title-script">Prenez soin<br>de vous</h2>
-        <div class="divider-pink"></div>
-
-        <p class="rdv-body">Réservez votre moment de beauté en ligne sur Planity, disponible 24h/24 — ou appelez directement Céline pour un rendez-vous personnalisé.</p>
-
-        <div class="rdv-info">
-          <div class="rdv-info-item">
-            <div class="rdv-info-icon">📍</div>
-            <div>Argelès-Gazost, 65400 — Sud Ouest</div>
-          </div>
-          <div class="rdv-info-item">
-            <div class="rdv-info-icon">📞</div>
-            <div><strong>06 11 73 89 73</strong></div>
-          </div>
-          <div class="rdv-info-item">
-            <div class="rdv-info-icon">🕐</div>
-            <div>Ouvert 7j/7 — <strong>Même le dimanche !</strong></div>
-          </div>
-          <div class="rdv-info-item">
-            <div class="rdv-info-icon">📱</div>
-            <div>Retrouvez-moi sur <strong>@sakura.institut65</strong></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="rdv-card fade fade-d1">
-        <img src="images/logo.png" alt="Logo Sakura">
-        <div class="rdv-card-title">Réserver en ligne</div>
-        <p class="rdv-card-body">Réservation 24h/24 sur Planity. Confirmation immédiate, rappel SMS avant votre séance.</p>
-        <a href="https://www.planity.com/sakura-by-celine-65400-argeles-gazost" target="_blank" class="btn btn-fuchsia" style="width:100%;text-align:center;display:block;margin-bottom:1rem;">Planity · Réserver</a>
-        <div class="rdv-or">— ou par téléphone —</div>
-        <div class="rdv-phone">06 11 73 89 73</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     ENGAGEMENT
-============================================================ -->
-<section id="engagement">
-  <div class="container">
-    <div class="engagement-wrap">
-
-      <div class="engagement-text fade">
-        <span class="tag">Engagement & valeurs</span>
-        <h2 class="title-script">Une beauté<br>qui a du cœur</h2>
-        <div class="divider-pink"></div>
-        <p class="engagement-body">En octobre 2023, grâce à votre participation et à votre fidélité, l'Institut Sakura a fait un don de <strong>150 €</strong> à la Ligue contre le Cancer. Restez vigilantes et prenez soin de vous.</p>
-        <br>
-        <p class="engagement-body">Chez Sakura, prendre soin de vous c'est aussi s'engager pour des causes qui comptent. Je sélectionne des produits bio et certifiés, je travaille dans le respect de votre peau et de l'environnement.</p>
-        <br>
-        <p class="engagement-body" style="font-style:italic;color:var(--fuchsia);">— Céline</p>
-      </div>
-
-      <div class="engagement-img fade fade-d1">
-        <img src="images/cancer-awareness.jpeg" alt="Don Ligue contre le Cancer">
-      </div>
-
-    </div>
+    <p style="font-family:'Dancing Script',cursive;font-size:2.5rem;color:#fff;margin-bottom:1rem;">Prête à prendre soin de vous ?</p>
+    <a href="reserver.html" class="btn btn-white">Prendre rendez-vous</a>
   </div>
 </section>
 
@@ -584,12 +258,12 @@
       <div class="footer-col">
         <h4>Soins</h4>
         <ul class="footer-links">
-          <li><a href="#services">Manucure & Pédicure</a></li>
-          <li><a href="#services">Rehaussement cils</a></li>
-          <li><a href="#services">Épilations</a></li>
-          <li><a href="#services">Massages relaxants</a></li>
-          <li><a href="#services">Soins du visage</a></li>
-          <li><a href="#services">Drainage lymphatique</a></li>
+          <li><a href="soins.html">Manucure & Pédicure</a></li>
+          <li><a href="soins.html">Rehaussement cils</a></li>
+          <li><a href="soins.html">Épilations</a></li>
+          <li><a href="soins.html">Massages relaxants</a></li>
+          <li><a href="soins.html">Soins du visage</a></li>
+          <li><a href="soins.html">Drainage lymphatique</a></li>
         </ul>
       </div>
 
@@ -600,7 +274,7 @@
           <li><a href="#">Argelès-Gazost, 65400</a></li>
           <li><a href="https://www.planity.com/sakura-by-celine-65400-argeles-gazost" target="_blank">Réserver sur Planity</a></li>
           <li><a href="https://www.instagram.com/sakura.institut65" target="_blank">@sakura.institut65</a></li>
-          <li><a href="#engagement">Nos engagements</a></li>
+          <li><a href="univers.html">Nos engagements</a></li>
         </ul>
       </div>
 
@@ -640,7 +314,7 @@
     petalContainer.appendChild(p);
   }
 
-  /* Smooth scroll */
+  /* Smooth scroll (ancres internes uniquement) */
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const t = document.querySelector(a.getAttribute('href'));
@@ -648,48 +322,11 @@
     });
   });
 
-  /* Avis carousel */
-  (function() {
-    const carousel = document.getElementById('avisCarousel');
-    if (!carousel) return;
-    const cards = carousel.querySelectorAll('.avis-card');
-    const dotsWrap = document.getElementById('avisDots');
-    const VISIBLE = 3;
-    const total = cards.length;
-    let current = 0;
-
-    // Build dots
-    for (let i = 0; i < total; i++) {
-      const d = document.createElement('div');
-      d.className = 'avis-dot' + (i === 0 ? ' active' : '');
-      d.addEventListener('click', () => goTo(i));
-      dotsWrap.appendChild(d);
-    }
-    function updateDots() {
-      dotsWrap.querySelectorAll('.avis-dot').forEach((d, i) => d.classList.toggle('active', i === current));
-    }
-    function goTo(idx) {
-      current = Math.max(0, Math.min(idx, total - 1));
-      const cardW = cards[0].offsetWidth + 24;
-      carousel.scrollTo({ left: current * cardW, behavior: 'smooth' });
-      updateDots();
-    }
-    document.getElementById('avisPrev').addEventListener('click', () => goTo(current - 1));
-    document.getElementById('avisNext').addEventListener('click', () => goTo(current + 1));
-
-    // Sync dots on scroll
-    carousel.addEventListener('scroll', () => {
-      const cardW = cards[0].offsetWidth + 24;
-      current = Math.round(carousel.scrollLeft / cardW);
-      updateDots();
-    });
-
-    // Drag to scroll
-    let isDragging = false, startX, scrollLeft;
-    carousel.addEventListener('mousedown', e => { isDragging = true; startX = e.pageX - carousel.offsetLeft; scrollLeft = carousel.scrollLeft; carousel.classList.add('grabbing'); });
-    carousel.addEventListener('mousemove', e => { if (!isDragging) return; e.preventDefault(); carousel.scrollLeft = scrollLeft - (e.pageX - carousel.offsetLeft - startX); });
-    ['mouseup','mouseleave'].forEach(ev => carousel.addEventListener(ev, () => { isDragging = false; carousel.classList.remove('grabbing'); }));
-  })();
+  /* Active nav */
+  const current = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    if (a.getAttribute('href') === current) a.classList.add('active');
+  });
 </script>
 
 </body>
