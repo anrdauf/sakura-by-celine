@@ -1111,6 +1111,12 @@
     }
 
     /* =============================================
+       INSTAGRAM CTA (galerie page)
+    ============================================= */
+    .instagram-cta { text-align: center; padding: 3rem 0; }
+    .instagram-cta p { font-size: 0.95rem; color: var(--plum-light); margin-bottom: 1rem; }
+
+    /* =============================================
        RESPONSIVE
     ============================================= */
     @media (max-width: 1024px) {
