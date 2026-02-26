@@ -1110,6 +1110,12 @@
       line-height: 1.7;
     }
 
+    /* Produit backgrounds */
+    .produit-bg-clairjoie { background-image: url('images/clairjoie-1.jpeg'); }
+    .produit-bg-skincare  { background-image: url('images/skincare-coreenne.jpeg'); }
+    /* Engagement citation */
+    .engagement-citation { font-style: italic; color: var(--fuchsia); }
+
     /* =============================================
        INSTAGRAM CTA (galerie page)
     ============================================= */
