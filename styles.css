@@ -1088,6 +1088,29 @@
     }
 
     /* =============================================
+       SHARED PAGE COMPONENTS
+    ============================================= */
+    .cta-band {
+      background: linear-gradient(135deg, var(--fuchsia), var(--fuchsia-l));
+      padding: 4rem 0;
+      text-align: center;
+    }
+    .cta-band-title {
+      font-family: var(--script);
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      color: #fff;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin: 0 auto;
+      font-weight: 300;
+      line-height: 1.7;
+    }
+
+    /* =============================================
        RESPONSIVE
     ============================================= */
     @media (max-width: 1024px) {
