@@ -1063,6 +1063,31 @@
     .footer-copy { font-size: 0.78rem; color: rgba(248,180,212,0.35); }
 
     /* =============================================
+       PAGE HERO INTERNE
+    ============================================= */
+    .page-hero {
+      background: linear-gradient(135deg, #fde8f3 0%, #fdf0f8 50%, #fff5fb 100%);
+      padding: 9rem 0 5rem;
+      text-align: center;
+    }
+    .page-hero-desc {
+      font-size: 1rem;
+      color: var(--plum-light);
+      font-weight: 300;
+      max-width: 520px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    /* =============================================
+       ACTIVE NAV LINK
+    ============================================= */
+    .nav-links a.active {
+      color: var(--fuchsia);
+      font-weight: 600;
+    }
+
+    /* =============================================
        RESPONSIVE
     ============================================= */
     @media (max-width: 1024px) {

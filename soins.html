@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos Soins — Sakura by Céline · Argelès-Gazost</title>
+  <meta name="description" content="Découvrez tous les soins de l'Institut Sakura by Céline : épilations, massages, soins visage, manucure, pédicure, drainage lymphatique, rehaussement de cils.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+============================================================ -->
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="images/logo.png" alt="Logo Sakura by Céline">
+    <div class="nav-logo-text">
+      <span class="nav-logo-script">Sakura</span>
+      <span class="nav-logo-sub">by Céline</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="soins.html">Soins</a></li>
+    <li><a href="univers.html">L'Univers</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="reserver.html" class="nav-rdv">Réserver</a></li>
+  </ul>
+
+  <button class="hamburger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile nav -->
+<div id="mobile-nav">
+  <button class="close-btn" onclick="closeMobile()">✕</button>
+  <a href="index.html" onclick="closeMobile()">Accueil</a>
+  <a href="soins.html" onclick="closeMobile()">Soins</a>
+  <a href="univers.html" onclick="closeMobile()">L'Univers</a>
+  <a href="galerie.html" onclick="closeMobile()">Galerie</a>
+  <a href="reserver.html" onclick="closeMobile()">Réserver</a>
+</div>
+
+<!-- ============================================================
+     PAGE HERO
+============================================================ -->
+<section class="page-hero">
+  <div class="container">
+    <span class="tag">Prestations</span>
+    <h1 class="title-script">Nos Soins</h1>
+    <div class="divider-pink center"></div>
+    <p class="page-hero-desc">Une gamme complète de soins beauté et bien-être, dans un espace chaleureux au cœur d'Argelès-Gazost.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES
+============================================================ -->
+<section id="services">
+  <div class="container">
+    <div class="section-header fade">
+      <span class="tag">Ce que je propose</span>
+      <h2 class="title-script">Tous les soins</h2>
+      <div class="divider-pink center"></div>
+      <p style="font-size:0.95rem; color:var(--text-muted); max-width:520px; margin: 0 auto; font-weight:300; line-height:1.7;">Chaque soin est réalisé avec attention et passion, avec des produits soigneusement sélectionnés pour votre bien-être.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card fade">
+        <div class="service-icon">💅</div>
+        <div class="service-name">Manucure & Pédicure</div>
+        <p class="service-desc">Soin complet des mains et des pieds. Pose de vernis semi-permanent, nail art, modelage relaxant pour des mains et pieds parfaits.</p>
+      </div>
+
+      <div class="service-card fade fade-d1">
+        <div class="service-icon">👁</div>
+        <div class="service-name">Rehaussement de cils</div>
+        <p class="service-desc">Technique naturelle pour sublimer votre regard. Un effet courbé et allongé qui dure jusqu'à 8 semaines, sans entretien quotidien.</p>
+      </div>
+
+      <div class="service-card fade fade-d2">
+        <div class="service-icon">🌸</div>
+        <div class="service-name">Épilations</div>
+        <p class="service-desc">Épilations à la cire pour toutes les zones, réalisées avec douceur et précision pour un résultat durable et une peau soyeuse.</p>
+      </div>
+
+      <div class="service-card fade">
+        <div class="service-icon">💆</div>
+        <div class="service-name">Massages relaxants</div>
+        <p class="service-desc">Massages corps enveloppants pour relâcher les tensions, libérer le stress et retrouver un équilibre profond. Une parenthèse de douceur.</p>
+      </div>
+
+      <div class="service-card fade fade-d1">
+        <div class="service-icon">✨</div>
+        <div class="service-name">Soins du visage</div>
+        <p class="service-desc">Soins nettoyants, hydratants et anti-âge réalisés avec les cosmétiques bio Clairjoie Paris. Peau éclatante et revitalisée garantie.</p>
+      </div>
+
+      <div class="service-card fade fade-d2">
+        <div class="service-icon">🩷</div>
+        <div class="service-name">Drainage lymphatique</div>
+        <p class="service-desc">Technique de massage doux favorisant la circulation lymphatique. Idéal contre la rétention d'eau, pour des jambes légères et un corps tonifié.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PRODUITS
+============================================================ -->
+<section id="produits">
+  <div class="container">
+    <div class="section-header fade">
+      <span class="tag">Ce que j'utilise</span>
+      <h2 class="title-script">Produits d'exception</h2>
+      <div class="divider-pink center"></div>
+      <p style="font-size:0.95rem; color:var(--text-muted); max-width:520px; margin: 0 auto; font-weight:300; line-height:1.7;">Des marques sélectionnées pour leur qualité, leur efficacité et leur respect de la peau.</p>
+    </div>
+
+    <div class="produits-grid">
+
+      <div class="produit-card fade">
+        <div class="produit-bg" style="background-image: url('images/clairjoie-1.jpeg');"></div>
+        <div class="produit-overlay"></div>
+        <div class="produit-content">
+          <span class="produit-badge">Bio certifié · Made in France</span>
+          <div class="produit-name">Clairjoie Paris</div>
+          <p class="produit-desc">Cosmétiques bio et naturels depuis 2005, conçus dans un laboratoire certifié en Loire-Atlantique. Crèmes visage, gommages et soins anti-âge d'une exigence absolue.</p>
+        </div>
+      </div>
+
+      <div class="produit-card fade fade-d1">
+        <div class="produit-bg" style="background-image: url('images/skincare-coreenne.jpeg');"></div>
+        <div class="produit-overlay"></div>
+        <div class="produit-content">
+          <span class="produit-badge">K-Beauty · Skincare Coréenne</span>
+          <div class="produit-name">Skincare Coréenne</div>
+          <p class="produit-desc">Les meilleures innovations de la K-Beauty pour une hydratation intense, un éclat garanti et une peau revitalisée. Des soins visage d'avant-garde.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CTA BAND
+============================================================ -->
+<section style="background:linear-gradient(135deg,#d4267e,#e8509a);padding:4rem 0;text-align:center;">
+  <div class="container">
+    <p style="font-family:'Dancing Script',cursive;font-size:2.5rem;color:#fff;margin-bottom:1rem;">Envie de prendre soin de vous ?</p>
+    <a href="reserver.html" class="btn btn-white">Réserver ma séance</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          <img src="images/logo.png" alt="Sakura by Céline">
+          <div>
+            <div class="footer-brand-name">Sakura</div>
+            <div class="footer-brand-sub">by Céline</div>
+          </div>
+        </div>
+        <p>Institut de Beauté & Bien-être à Argelès-Gazost. Un cocon chaleureux pour prendre soin de vous — même le dimanche.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/sakura.institut65" target="_blank" class="f-soc" aria-label="Instagram">IG</a>
+          <a href="https://www.planity.com/sakura-by-celine-65400-argeles-gazost" target="_blank" class="f-soc" aria-label="Planity">P</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Soins</h4>
+        <ul class="footer-links">
+          <li><a href="soins.html">Manucure & Pédicure</a></li>
+          <li><a href="soins.html">Rehaussement cils</a></li>
+          <li><a href="soins.html">Épilations</a></li>
+          <li><a href="soins.html">Massages relaxants</a></li>
+          <li><a href="soins.html">Soins du visage</a></li>
+          <li><a href="soins.html">Drainage lymphatique</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:0611738973">06 11 73 89 73</a></li>
+          <li><a href="#">Argelès-Gazost, 65400</a></li>
+          <li><a href="https://www.planity.com/sakura-by-celine-65400-argeles-gazost" target="_blank">Réserver sur Planity</a></li>
+          <li><a href="https://www.instagram.com/sakura.institut65" target="_blank">@sakura.institut65</a></li>
+          <li><a href="univers.html">Nos engagements</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Sakura by Céline — Institut de Beauté · Argelès-Gazost</p>
+      <p class="footer-copy">Mentions légales · Politique de confidentialité</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* Nav scroll */
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 50));
+
+  /* Mobile */
+  document.getElementById('burger').addEventListener('click', () => document.getElementById('mobile-nav').classList.add('open'));
+  function closeMobile() { document.getElementById('mobile-nav').classList.remove('open'); }
+
+  /* Fade in */
+  const io = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.1 });
+  document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+  /* Active nav */
+  const current = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.nav-links a, #mobile-nav a').forEach(a => {
+    if (a.getAttribute('href') === current) a.classList.add('active');
+  });
+
+  /* Smooth scroll (ancres internes uniquement) */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = a.getAttribute('href');
+      if (target === '#') return;
+      const t = document.querySelector(target);
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+</script>
+
+</body>
+</html>
