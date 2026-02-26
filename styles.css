@@ -1117,6 +1117,16 @@
     .instagram-cta p { font-size: 0.95rem; color: var(--plum-light); margin-bottom: 1rem; }
 
     /* =============================================
+       INFOS PRATIQUES (reserver.html)
+    ============================================= */
+    .infos-section { background: var(--white); padding: 5rem 0; }
+    .infos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; text-align: center; }
+    .info-card { padding: 2rem; }
+    .info-card .info-icon { font-size: 2rem; margin-bottom: 1rem; }
+    .info-card h3 { font-family: var(--script); font-size: 1.5rem; color: var(--fuchsia); margin-bottom: 0.5rem; }
+    .info-card p { font-size: 0.9rem; color: var(--plum-light); line-height: 1.6; }
+
+    /* =============================================
        RESPONSIVE
     ============================================= */
     @media (max-width: 1024px) {
@@ -1136,7 +1146,8 @@
       .hamburger { display: flex; }
       .services-grid,
       .produits-grid,
-      .galerie-grid { grid-template-columns: 1fr; }
+      .galerie-grid,
+      .infos-grid { grid-template-columns: 1fr; }
       .hero-circle-1 { width: 280px; height: 280px; }
       .hero-circle-ring { width: 260px; height: 260px; }
       .hero-logo-big { width: 180px; height: 180px; }

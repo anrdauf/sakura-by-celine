@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réserver — Sakura by Céline · Argelès-Gazost</title>
+  <meta name="description" content="Réservez votre soin à l'Institut Sakura by Céline à Argelès-Gazost. Réservation en ligne 24h/24 sur Planity ou par téléphone. Partenariat Pyrénées Gym : 20% de réduction.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+============================================================ -->
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="images/logo.png" alt="Logo Sakura by Céline">
+    <div class="nav-logo-text">
+      <span class="nav-logo-script">Sakura</span>
+      <span class="nav-logo-sub">by Céline</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="soins.html">Soins</a></li>
+    <li><a href="univers.html">L'Univers</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="reserver.html" class="nav-rdv">Réserver</a></li>
+  </ul>
+
+  <button class="hamburger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile nav -->
+<div id="mobile-nav">
+  <button class="close-btn" onclick="closeMobile()">✕</button>
+  <a href="index.html" onclick="closeMobile()">Accueil</a>
+  <a href="soins.html" onclick="closeMobile()">Soins</a>
+  <a href="univers.html" onclick="closeMobile()">L'Univers</a>
+  <a href="galerie.html" onclick="closeMobile()">Galerie</a>
+  <a href="reserver.html" onclick="closeMobile()">Réserver</a>
+</div>
+
+<!-- ============================================================
+     PAGE HERO
+============================================================ -->
+<section class="page-hero">
+  <div class="container">
+    <span class="tag">Réservation</span>
+    <h1 class="title-script">Prenez soin de vous</h1>
+    <div class="divider-pink center"></div>
+    <p class="page-hero-desc">Réservez votre moment de beauté en ligne 24h/24 sur Planity, ou appelez directement Céline.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     RENDEZ-VOUS
+============================================================ -->
+<section id="rendez-vous" style="background:var(--white);padding:7rem 0;">
+  <div class="container">
+    <div class="rdv-wrap">
+
+      <div class="rdv-text fade">
+        <span class="tag">Réservation</span>
+        <h2 class="title-script">Prenez soin<br>de vous</h2>
+        <div class="divider-pink"></div>
+
+        <p class="rdv-body">Réservez votre moment de beauté en ligne sur Planity, disponible 24h/24 — ou appelez directement Céline pour un rendez-vous personnalisé.</p>
+
+        <div class="rdv-info">
+          <div class="rdv-info-item">
+            <div class="rdv-info-icon">📍</div>
+            <div>Argelès-Gazost, 65400 — Sud Ouest</div>
+          </div>
+          <div class="rdv-info-item">
+            <div class="rdv-info-icon">📞</div>
+            <div><strong>06 11 73 89 73</strong></div>
+          </div>
+          <div class="rdv-info-item">
+            <div class="rdv-info-icon">🕐</div>
+            <div>Ouvert 7j/7 — <strong>Même le dimanche !</strong></div>
+          </div>
+          <div class="rdv-info-item">
+            <div class="rdv-info-icon">📱</div>
+            <div>Retrouvez-moi sur <strong>@sakura.institut65</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rdv-card fade fade-d1">
+        <img src="images/logo.png" alt="Logo Sakura">
+        <div class="rdv-card-title">Réserver en ligne</div>
+        <p class="rdv-card-body">Réservation 24h/24 sur Planity. Confirmation immédiate, rappel SMS avant votre séance.</p>
+        <a href="https://www.planity.com/sakura-by-celine-65400-argeles-gazost" target="_blank" class="btn btn-fuchsia" style="width:100%;text-align:center;display:block;margin-bottom:1rem;">Planity · Réserver</a>
+        <div class="rdv-or">— ou par téléphone —</div>
+        <div class="rdv-phone">06 11 73 89 73</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PARTENARIAT
+============================================================ -->
+<section id="partenariat">
+  <!-- Deco petals -->
+  <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none;opacity:0.1;">
+    <div style="position:absolute;top:-50px;right:-50px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,0.15);"></div>
+    <div style="position:absolute;bottom:-80px;left:10%;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,0.1);"></div>
+  </div>
+
+  <div class="container">
+    <div class="partner-wrap">
+
+      <div class="partner-text fade">
+        <span class="tag">Offre exclusive</span>
+        <div class="partner-title">Partenariat<br>Pyrénées Gym</div>
+        <p class="partner-desc">Sakura by Céline et Pyrénées Gym s'associent pour prendre soin de vous dans tous les sens du terme. Coaching, fitness, nutrition… et maintenant beauté et bien-être !</p>
+
+        <div class="partner-highlight">
+          <div class="partner-pct">20%</div>
+          <div class="partner-pct-txt">de remise sur tous les soins de l'institut<br>pour les membres de Pyrénées Gym</div>
+        </div>
+
+        <p style="font-size:0.82rem;color:rgba(255,255,255,0.6);margin-bottom:1.5rem;">Offres non cumulables · Sur présentation de votre carte membre</p>
+        <a href="https://www.planity.com/sakura-by-celine-65400-argeles-gazost" target="_blank" class="btn btn-white">Réserver avec réduction</a>
+      </div>
+
+      <div class="partner-img-wrap fade fade-d1">
+        <img src="images/partenariat-gym.jpeg" alt="Partenariat Pyrénées Gym">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     INFOS PRATIQUES
+============================================================ -->
+<section class="infos-section" id="infos">
+  <div class="container">
+    <div class="section-header fade">
+      <span class="tag">Informations pratiques</span>
+      <h2 class="title-script">Nous trouver</h2>
+      <div class="divider-pink center"></div>
+    </div>
+    <div class="infos-grid">
+      <div class="info-card fade">
+        <div class="info-icon">📍</div>
+        <h3>Adresse</h3>
+        <p>Argelès-Gazost, 65400<br>Sud-Ouest</p>
+      </div>
+      <div class="info-card fade fade-d1">
+        <div class="info-icon">🕐</div>
+        <h3>Horaires</h3>
+        <p>Ouvert 7j/7<br><strong>Même le dimanche !</strong></p>
+      </div>
+      <div class="info-card fade fade-d2">
+        <div class="info-icon">📞</div>
+        <h3>Contact</h3>
+        <p><strong>06 11 73 89 73</strong><br>@sakura.institut65</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          <img src="images/logo.png" alt="Sakura by Céline">
+          <div>
+            <div class="footer-brand-name">Sakura</div>
+            <div class="footer-brand-sub">by Céline</div>
+          </div>
+        </div>
+        <p>Institut de Beauté & Bien-être à Argelès-Gazost. Un cocon chaleureux pour prendre soin de vous — même le dimanche.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/sakura.institut65" target="_blank" class="f-soc" aria-label="Instagram">IG</a>
+          <a href="https://www.planity.com/sakura-by-celine-65400-argeles-gazost" target="_blank" class="f-soc" aria-label="Planity">P</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Soins</h4>
+        <ul class="footer-links">
+          <li><a href="soins.html">Manucure & Pédicure</a></li>
+          <li><a href="soins.html">Rehaussement cils</a></li>
+          <li><a href="soins.html">Épilations</a></li>
+          <li><a href="soins.html">Massages relaxants</a></li>
+          <li><a href="soins.html">Soins du visage</a></li>
+          <li><a href="soins.html">Drainage lymphatique</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:0611738973">06 11 73 89 73</a></li>
+          <li><a href="#">Argelès-Gazost, 65400</a></li>
+          <li><a href="https://www.planity.com/sakura-by-celine-65400-argeles-gazost" target="_blank">Réserver sur Planity</a></li>
+          <li><a href="https://www.instagram.com/sakura.institut65" target="_blank">@sakura.institut65</a></li>
+          <li><a href="reserver.html#partenariat">Partenariat Pyrénées Gym</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Sakura by Céline — Institut de Beauté · Argelès-Gazost</p>
+      <p class="footer-copy">Mentions légales · Politique de confidentialité</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 50));
+  document.getElementById('burger').addEventListener('click', () => document.getElementById('mobile-nav').classList.add('open'));
+  function closeMobile() { document.getElementById('mobile-nav').classList.remove('open'); }
+  const io = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.1 });
+  document.querySelectorAll('.fade').forEach(el => io.observe(el));
+  const current = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.nav-links a, #mobile-nav a').forEach(a => {
+    if (a.getAttribute('href') === current) a.classList.add('active');
+  });
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = a.getAttribute('href');
+      if (target === '#') return;
+      const t = document.querySelector(target);
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+</script>
+
+</body>
+</html>
