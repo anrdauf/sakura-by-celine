@@ -317,14 +317,16 @@
   /* Smooth scroll (ancres internes uniquement) */
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
-      const t = document.querySelector(a.getAttribute('href'));
+      const target = a.getAttribute('href');
+      if (target === '#') return;
+      const t = document.querySelector(target);
       if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     });
   });
 
   /* Active nav */
   const current = location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.nav-links a').forEach(a => {
+  document.querySelectorAll('.nav-links a, #mobile-nav a').forEach(a => {
     if (a.getAttribute('href') === current) a.classList.add('active');
   });
 </script>
